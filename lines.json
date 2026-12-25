@@ -1,0 +1,92 @@
+[
+{
+"id": "L0",
+"side": "b",
+"name": "Queen's Gambit with Bg5 (Lasker)",
+"moves": "d4 Nf6 c4 e6 Nc3 d5 Bg5 Be7 e3 O-O Nf3 h6 Bh4 Ne4 Bxe7 Qxe7 Rc1 c6 Bd3 Nxc3 Rxc3 dxc4 Bxc4 Nd7 O-O e5"
+},
+{
+"id": "L1",
+"side": "b",
+"name": "Lasker with cxd5",
+"moves": "d4 Nf6 c4 e6 Nc3 d5 Bg5 Be7 e3 O-O Nf3 h6 Bh4 Ne4 Bxe7 Qxe7 cxd5 Nxc3 bxc3 exd5 Qb3 Rd8 c4 dxc4 Bxc4 Nc6"
+},
+{
+"id": "L2",
+"side": "b",
+"name": "Exchange Variation",
+"moves": "d4 Nf6 c4 e6 Nc3 d5 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 O-O Qc2 Nbd7 Nge2 Re8 O-O Nf8"
+},
+{
+"id": "L3",
+"side": "b",
+"name": "Queen's Gambit with Bf4",
+"moves": "d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bf4 O-O e3 c5 dxc5 Bxc5 Qc2 Nc6 a3 Qa5"
+},
+{
+"id": "L4",
+"side": "b",
+"name": "Catalan",
+"moves": "d4 Nf6 c4 e6 g3 d5 Bg2 Be7 Nf3 O-O O-O dxc4 Qc2 a6 Qxc4 b5 Qc2 Bb7"
+},
+{
+"id": "L5",
+"side": "b",
+"name": "London System",
+"moves": "d4 Nf6 Bf4 d5 e3 c5 c3 Nc6 Nd2 e6 Ngf3 Bd6 Bg3 O-O Bd3 b6"
+},
+{
+"id": "L6",
+"side": "b",
+"name": "Colle System",
+"moves": "d4 Nf6 Nf3 d5 e3 e6 Bd3 c5 c3 Nc6 Nbd2 Be7 O-O O-O dxc5 Bxc5 e4 Qc7"
+},
+{
+"id": "L7",
+"side": "b",
+"name": "Jobava London",
+"moves": "d4 Nf6 Nc3 d5 Bf4 e6 Nb5 Na6 e3 Be7 Nf3 O-O"
+},
+{
+"id": "L8",
+"side": "b",
+"name": "Trompowsky",
+"moves": "d4 Nf6 Bg5 d5 e3 e6 Nd2 Be7 Ngf3 O-O Bd3 c5 c3 Nc6"
+},
+{
+"id": "L9",
+"side": "b",
+"name": "English",
+"moves": "c4 e6 Nc3 d5 d4 Nf6 Nf3 Be7 g3 O-O Bg2 dxc4 Ne5 Nc6"
+},
+{
+"id": "L10",
+"side": "b",
+"name": "Reti and King's Indian Attack",
+"moves": "Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 d3 O-O Nbd2 c5 e4 Nc6 Re1 b5"
+},
+{
+"id": "L11",
+"side": "w",
+"name": "Scotch: win the d6 pawn, queens off",
+"moves": "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nxd4 Qxd4 c5 Qd3 d6 Nc3 Nf6 Bf4 Be7 O-O-O O-O Bxd6 Bxd6 Qxd6 Qxd6 Rxd6 Be6 Be2 Rfd8 Rhd1 Rxd6 Rxd6 Kf8 f4"
+},
+{
+"id": "L12",
+"side": "w",
+"name": "Scotch: win the d6 pawn, Black plays Qa5",
+"moves": "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nxd4 Qxd4 c5 Qd3 Nf6 Nc3 d6 Bf4 Be7 O-O-O O-O Bxd6 Bxd6 Qxd6 Qa5 Bc4 Qb4 Bd5"
+},
+{
+"id": "L14",
+"side": "w",
+"name": "Scotch with Bc5: jump to d5",
+"moves": "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Nb3 Bb6 Nc3 Qf6 Qe2 Nd4 Nxd4 Bxd4 Nd5 Qc6 Bf4 Bb6 a4 a5 O-O-O"
+},
+{
+"id": "L15",
+"side": "w",
+"name": "Scotch with Qf6",
+"moves": "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Qf6 Nb5 Bc5 Qe2 Kd8 N1c3 Nge7 Na4 Bb4+ c3"
+}
+]
